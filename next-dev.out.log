@@ -1,0 +1,11 @@
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3012
+   - Network:      http://192.168.1.25:3012
+   - Experiments (use with caution):
+     · serverActions
+
+ ✓ Starting...
+ ✓ Ready in 2.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 1455ms (564 modules)
+ GET / 200 in 1912ms

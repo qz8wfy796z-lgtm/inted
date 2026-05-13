@@ -1,0 +1,105 @@
+{
+  "createdAt": "2026-04-26T18:20:44.366Z",
+  "token": "7fcb6baa-ec6f-4ac9-85dd-3f11dfd0b7e4",
+  "dashboardOrigin": "http://localhost:3001",
+  "task": {
+    "itemId": "8439312255",
+    "productName": "Diesel Industry Y2K Coupe Droite Jeans Parachute Premium Rétro Old Money Vintage - Taille W36 L32",
+    "editUrl": "https://www.vinted.fr/items/8439312255/edit",
+    "itemUrl": "https://www.vinted.fr/items/8439312255",
+    "deletePath": "/api/v2/items/8439312255/delete",
+    "createPath": "/api/v2/item_upload/items",
+    "createPayload": {
+      "item": {
+        "currency": "EUR",
+        "title": "Diesel Industry Y2K Coupe Droite Jeans Parachute Premium Rétro Old Money Vintage - Taille W36 L32",
+        "description": "Diesel Industry Y2K Coupe Droite Jeans Parachute Premium Rétro Old Money Vintage - Taille W36 L32",
+        "brand_id": 161,
+        "size_id": 1640,
+        "catalog_id": 1819,
+        "is_unisex": false,
+        "price": 20,
+        "package_size_id": 1,
+        "shipment_prices": {},
+        "color_ids": [
+          9,
+          27
+        ],
+        "assigned_photos": [
+          {
+            "id": 35505450474,
+            "orientation": 0
+          },
+          {
+            "id": 35505450477,
+            "orientation": 0
+          },
+          {
+            "id": 35505450482,
+            "orientation": 0
+          },
+          {
+            "id": 35505450489,
+            "orientation": 0
+          },
+          {
+            "id": 35505450491,
+            "orientation": 0
+          },
+          {
+            "id": 35505450494,
+            "orientation": 0
+          }
+        ],
+        "item_attributes": [
+          {
+            "code": "condition",
+            "ids": [
+              2
+            ]
+          }
+        ]
+      },
+      "feedback_id": null,
+      "push_up": false,
+      "parcel": null,
+      "upload_session_id": null
+    },
+    "photoSources": [
+      {
+        "id": 35505450474,
+        "url": "https://images1.vinted.net/tc/03_02441_vgo4ajY7f1XMjgVC8MAbPUmR/1774008810.webp?s=b34b52a4d0d73cc5488de75c88867b08c2fde22e",
+        "orientation": 0
+      },
+      {
+        "id": 35505450477,
+        "url": "https://images1.vinted.net/tc/05_00178_QMamuTfYGNBJ85zugeiigYiC/1774008810.webp?s=0cf2f53c4a122576a993b579f485c3f36f4d6fb8",
+        "orientation": 0
+      },
+      {
+        "id": 35505450482,
+        "url": "https://images1.vinted.net/tc/05_01a40_MpMvQCARnzSB8aG4w8ndGhMs/1774008810.webp?s=cb7d9403c9778148631fe161b889a6d743b65ed6",
+        "orientation": 0
+      },
+      {
+        "id": 35505450489,
+        "url": "https://images1.vinted.net/tc/04_01917_xmYB7PugyGV7ZMaGqM1hB8t6/1774008810.webp?s=9ed571db24bb7cb5536a9e80fa2ffccd8fc1d00d",
+        "orientation": 0
+      },
+      {
+        "id": 35505450491,
+        "url": "https://images1.vinted.net/tc/05_0183e_bqVRrgujUZ4L5pjtDnjBJtSa/1774008810.webp?s=db260a78234770033f9fdb4550f679e75de17c9a",
+        "orientation": 0
+      },
+      {
+        "id": 35505450494,
+        "url": "https://images1.vinted.net/tc/01_00afc_Vso5iZih1ZRBzakzo3rUV5bt/1774008810.webp?s=22ebde4d1fac06935875bc4a00f9f70dd1e280d8",
+        "orientation": 0
+      }
+    ],
+    "auth": {
+      "accessToken": "eyJraWQiOiJFNTdZZHJ1SHBsQWp1MmNObzFEb3JIM2oyN0J1NS1zX09QNVB3UGlobjVNIiwiYWxnIjoiUFMyNTYifQ.eyJhY2NvdW50X2lkIjo1NjI2OTkyOCwiYXBwX2lkIjo0LCJhdWQiOiJmci5jb3JlLmFwaSIsImNsaWVudF9pZCI6IndlYiIsImV4cCI6MTc3NzI0MjMxNiwiaWF0IjoxNzc3MjM1MTE2LCJpc3MiOiJ2aW50ZWQtaWFtLXNlcnZpY2UiLCJwdXJwb3NlIjoiYWNjZXNzIiwic2NvcGUiOiJ1c2VyIiwic2lkIjoiN2M3NDhlMzctMTc3NzA1ODEzNCIsInN1YiI6Ijc4Mzg2NjY5IiwiY2MiOiJGUiIsImFuaWQiOiI1OGE1ODcxYy1hMDhmLTQzOTUtYmJkMC1mMTlhZDYyNjc1NGIiLCJhY3QiOnsic3ViIjoiNzgzODY2NjkifX0.tnXaqI5leiyjAkKNx0RSG02f3yxObfYlsOVhjY8_ltU0U_rSZaUbg9wV5mf5IxWG5tvcldI_FUcyebB7YvQHsSGQ5Lcnvj9k_dfww63d8BGnjj_4Cskcy5dHOCjBpiXO8sNRLFvSo0gsadSvDe4raV1J4Tqd3FAHJVmtzJ0tbet3CoqGXnV44Lk6q8UlaXoVSlDC6IcaEHhE1Zy4nIkFZ_FHCrfgCm4yrqanBLD0ZJJG0Zu-XY2tWXDP6yg1PUMRIW6-SVkM1frB1Z7qHhbec01i59U1vL3b1kaSie3l-TuVsPypOTqI5z5AMqRiXXt9CcfKsAnuLaNyOMZN1j9lGg",
+      "csrfToken": "75f6c9fa-dc8e-4e52-a000-e09dd4084b3e"
+    }
+  }
+}

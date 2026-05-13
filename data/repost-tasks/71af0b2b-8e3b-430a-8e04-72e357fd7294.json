@@ -1,0 +1,166 @@
+{
+  "createdAt": "2026-04-26T18:21:47.406Z",
+  "token": "71af0b2b-8e3b-430a-8e04-72e357fd7294",
+  "dashboardOrigin": "http://localhost:3001",
+  "task": {
+    "itemId": "8555476656",
+    "productName": "Gilet serré torsadé Ralph Lauren élégant Blanc Taille M - très bon état",
+    "editUrl": "https://www.vinted.fr/items/8555476656/edit",
+    "itemUrl": "https://www.vinted.fr/items/8555476656",
+    "deletePath": "/api/v2/items/8555476656/delete",
+    "createPath": "/api/v2/item_upload/items",
+    "createPayload": {
+      "item": {
+        "currency": "EUR",
+        "title": "Gilet serré torsadé Ralph Lauren élégant Blanc Taille M - très bon état",
+        "description": "Gilet serré torsadé Ralph Lauren élégant Blanc Taille M - très bon état",
+        "brand_id": 88,
+        "size_id": 4,
+        "catalog_id": 194,
+        "is_unisex": false,
+        "price": 20,
+        "package_size_id": 1,
+        "shipment_prices": {},
+        "color_ids": [
+          12
+        ],
+        "assigned_photos": [
+          {
+            "id": 35999671161,
+            "orientation": 0
+          },
+          {
+            "id": 35999671166,
+            "orientation": 0
+          },
+          {
+            "id": 35999671170,
+            "orientation": 0
+          },
+          {
+            "id": 35999671175,
+            "orientation": 0
+          },
+          {
+            "id": 35999671184,
+            "orientation": 0
+          },
+          {
+            "id": 35999671186,
+            "orientation": 0
+          },
+          {
+            "id": 35999671190,
+            "orientation": 0
+          },
+          {
+            "id": 35999671194,
+            "orientation": 0
+          },
+          {
+            "id": 35999671199,
+            "orientation": 0
+          },
+          {
+            "id": 35999671205,
+            "orientation": 0
+          },
+          {
+            "id": 35999671210,
+            "orientation": 0
+          },
+          {
+            "id": 35999671218,
+            "orientation": 0
+          }
+        ],
+        "measurement_length": 53,
+        "measurement_width": 37,
+        "item_attributes": [
+          {
+            "code": "material",
+            "ids": [
+              44
+            ]
+          },
+          {
+            "code": "condition",
+            "ids": [
+              2
+            ]
+          }
+        ]
+      },
+      "feedback_id": null,
+      "push_up": false,
+      "parcel": null,
+      "upload_session_id": null
+    },
+    "photoSources": [
+      {
+        "id": 35999671161,
+        "url": "https://images1.vinted.net/tc/06_019a1_SngKCuothyt8X2B21wuQZftG/1775220822.webp?s=37570f16dc1f227273d1c99673c843efaaebc8fb",
+        "orientation": 0
+      },
+      {
+        "id": 35999671166,
+        "url": "https://images1.vinted.net/tc/03_01f83_gr4WujbjsEu7DarkPtmu7KFy/1775220822.webp?s=c902e87c5256a2cbb37292b8498e9b79d23856f6",
+        "orientation": 0
+      },
+      {
+        "id": 35999671170,
+        "url": "https://images1.vinted.net/tc/01_01b59_VejTqkgvnRr9WtmPC5vePNVV/1775220822.webp?s=0f3e5567835db4ea6933526f3844c75204342454",
+        "orientation": 0
+      },
+      {
+        "id": 35999671175,
+        "url": "https://images1.vinted.net/tc/03_0190c_pK9dhhx8iS9Ha4Gx8VKqWnNF/1775220822.webp?s=9cee3aad8850c2bb499f83eb290c53c7ddbf7d90",
+        "orientation": 0
+      },
+      {
+        "id": 35999671184,
+        "url": "https://images1.vinted.net/tc/01_01483_AKxg9SUGaZQ77favaijs3gcH/1775220822.webp?s=9cbfb95e1bdab102588893ae7ba2f01fcf4c159d",
+        "orientation": 0
+      },
+      {
+        "id": 35999671186,
+        "url": "https://images1.vinted.net/tc/04_009d4_abtatZbFkm1KdNp44GSipiGJ/1775220822.webp?s=8cad9966ca85c349026102e91a1c8f7cf5ad5ed5",
+        "orientation": 0
+      },
+      {
+        "id": 35999671190,
+        "url": "https://images1.vinted.net/tc/05_008cb_ReQcK3tH8ZuzZX9mx4vxKy3i/1775220822.webp?s=0953e6bf795609f676f936cc2224c757853827cb",
+        "orientation": 0
+      },
+      {
+        "id": 35999671194,
+        "url": "https://images1.vinted.net/tc/06_0054e_54RWtmuWNBsW6hA6u7Zm8uyh/1775220822.webp?s=fcea8ed8d54bff5f99958d175e3e635af98c7e32",
+        "orientation": 0
+      },
+      {
+        "id": 35999671199,
+        "url": "https://images1.vinted.net/tc/05_0170e_sjUPnDETxMNBotxEk4Dwn2gt/1775220822.webp?s=62af152ded85ff316ccf94a8fa1ed4a636f1f8da",
+        "orientation": 0
+      },
+      {
+        "id": 35999671205,
+        "url": "https://images1.vinted.net/tc/05_00469_SmZMLB93MuHPD5Ad4m3jpDc9/1775220822.webp?s=868de1a07342486e3f352bc1ad14dd3ec6fed09e",
+        "orientation": 0
+      },
+      {
+        "id": 35999671210,
+        "url": "https://images1.vinted.net/tc/01_00384_2nSQFsXuLFYj8C2ACLAdCp2G/1775220822.webp?s=8e411b93be1602534bbffb55f7cfde348b61d0ef",
+        "orientation": 0
+      },
+      {
+        "id": 35999671218,
+        "url": "https://images1.vinted.net/tc/05_00eae_y6XFtxv44jf4ZV6sEeXtuXkL/1775220822.webp?s=f51d3716d81dd3a2bb17ac4f4574d82d6583b537",
+        "orientation": 0
+      }
+    ],
+    "auth": {
+      "accessToken": "eyJraWQiOiJFNTdZZHJ1SHBsQWp1MmNObzFEb3JIM2oyN0J1NS1zX09QNVB3UGlobjVNIiwiYWxnIjoiUFMyNTYifQ.eyJhY2NvdW50X2lkIjo1NjI2OTkyOCwiYXBwX2lkIjo0LCJhdWQiOiJmci5jb3JlLmFwaSIsImNsaWVudF9pZCI6IndlYiIsImV4cCI6MTc3NzI0MjMxNiwiaWF0IjoxNzc3MjM1MTE2LCJpc3MiOiJ2aW50ZWQtaWFtLXNlcnZpY2UiLCJwdXJwb3NlIjoiYWNjZXNzIiwic2NvcGUiOiJ1c2VyIiwic2lkIjoiN2M3NDhlMzctMTc3NzA1ODEzNCIsInN1YiI6Ijc4Mzg2NjY5IiwiY2MiOiJGUiIsImFuaWQiOiI1OGE1ODcxYy1hMDhmLTQzOTUtYmJkMC1mMTlhZDYyNjc1NGIiLCJhY3QiOnsic3ViIjoiNzgzODY2NjkifX0.tnXaqI5leiyjAkKNx0RSG02f3yxObfYlsOVhjY8_ltU0U_rSZaUbg9wV5mf5IxWG5tvcldI_FUcyebB7YvQHsSGQ5Lcnvj9k_dfww63d8BGnjj_4Cskcy5dHOCjBpiXO8sNRLFvSo0gsadSvDe4raV1J4Tqd3FAHJVmtzJ0tbet3CoqGXnV44Lk6q8UlaXoVSlDC6IcaEHhE1Zy4nIkFZ_FHCrfgCm4yrqanBLD0ZJJG0Zu-XY2tWXDP6yg1PUMRIW6-SVkM1frB1Z7qHhbec01i59U1vL3b1kaSie3l-TuVsPypOTqI5z5AMqRiXXt9CcfKsAnuLaNyOMZN1j9lGg",
+      "csrfToken": "75f6c9fa-dc8e-4e52-a000-e09dd4084b3e"
+    }
+  }
+}

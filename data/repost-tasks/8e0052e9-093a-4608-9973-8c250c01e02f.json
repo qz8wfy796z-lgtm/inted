@@ -1,0 +1,174 @@
+{
+  "createdAt": "2026-04-26T11:00:04.246Z",
+  "token": "8e0052e9-093a-4608-9973-8c250c01e02f",
+  "dashboardOrigin": "http://localhost:3000",
+  "task": {
+    "itemId": "8752727398",
+    "productName": "Air Jordan 4 Retro SE Craft Photon Cream Yellow Beige très bon état - taille 40",
+    "editUrl": "https://www.vinted.fr/items/8752727398/edit",
+    "itemUrl": "https://www.vinted.fr/items/8752727398",
+    "deletePath": "/api/v2/items/8752727398/delete",
+    "createPath": "/api/v2/item_upload/items",
+    "createPayload": {
+      "item": {
+        "currency": "EUR",
+        "title": "Air Jordan 4 Retro SE Craft Photon Cream Yellow Beige très bon état - taille 40",
+        "description": "Air Jordan 4 Retro SE Craft Photon Cream Yellow Beige très bon état - taille 40",
+        "brand_id": 2703,
+        "size_id": 780,
+        "catalog_id": 1242,
+        "is_unisex": false,
+        "price": 55,
+        "package_size_id": 2,
+        "shipment_prices": {},
+        "color_ids": [
+          4,
+          3
+        ],
+        "assigned_photos": [
+          {
+            "id": 36984474867,
+            "orientation": 0
+          },
+          {
+            "id": 36984474880,
+            "orientation": 0
+          },
+          {
+            "id": 36984474892,
+            "orientation": 0
+          },
+          {
+            "id": 36984474903,
+            "orientation": 0
+          },
+          {
+            "id": 36984474911,
+            "orientation": 0
+          },
+          {
+            "id": 36984474921,
+            "orientation": 0
+          },
+          {
+            "id": 36984474930,
+            "orientation": 0
+          },
+          {
+            "id": 36984474937,
+            "orientation": 0
+          },
+          {
+            "id": 36984474945,
+            "orientation": 0
+          },
+          {
+            "id": 36984474953,
+            "orientation": 0
+          },
+          {
+            "id": 36984474962,
+            "orientation": 0
+          },
+          {
+            "id": 36984474974,
+            "orientation": 0
+          },
+          {
+            "id": 36984474985,
+            "orientation": 0
+          }
+        ],
+        "item_attributes": [
+          {
+            "code": "material",
+            "ids": [
+              298
+            ]
+          },
+          {
+            "code": "condition",
+            "ids": [
+              2
+            ]
+          }
+        ]
+      },
+      "feedback_id": null,
+      "push_up": false,
+      "parcel": null,
+      "upload_session_id": null
+    },
+    "photoSources": [
+      {
+        "id": 36984474867,
+        "url": "https://images1.vinted.net/tc/06_02310_FgTZgNhnThG3KtKpK3mQQXNW/1777206828.webp?s=488a4f4d9a848c6ddc012a54414a02336b919ea7",
+        "orientation": 0
+      },
+      {
+        "id": 36984474880,
+        "url": "https://images1.vinted.net/tc/04_01ad5_rCzDw9VR2pLe1tpo2mNpWX1k/1777206828.webp?s=c1a87c958f2105ffe97a2394a71d4b9db6e25389",
+        "orientation": 0
+      },
+      {
+        "id": 36984474892,
+        "url": "https://images1.vinted.net/tc/01_02251_h4n7tHCrm3k6TDcBiaV1JAqS/1777206828.webp?s=a141c4a04c93a86e13f379f328e00109adf7a77d",
+        "orientation": 0
+      },
+      {
+        "id": 36984474903,
+        "url": "https://images1.vinted.net/tc/05_01d3f_zGzEmMPrnGYJoa7sG2nJJcxe/1777206828.webp?s=eab3f657528cd058c1138e2962ead4cec720c8a2",
+        "orientation": 0
+      },
+      {
+        "id": 36984474911,
+        "url": "https://images1.vinted.net/tc/05_017f1_Y2pvcmPQjtJRsBhp9kXqqaA9/1777206828.webp?s=7a30a1efc2c6e2a7d0579958dd6839935147e330",
+        "orientation": 0
+      },
+      {
+        "id": 36984474921,
+        "url": "https://images1.vinted.net/tc/06_02513_jffXxU31K3EnHzcurJegZT2A/1777206828.webp?s=d4cd4f61a684cd375add58bd1329049456fad5b0",
+        "orientation": 0
+      },
+      {
+        "id": 36984474930,
+        "url": "https://images1.vinted.net/tc/06_01719_6rpnp7er9d65pWmshCSkgGvf/1777206828.webp?s=9c9cfb93f7249e7a9ee8d90c0e0dc1a72b30060d",
+        "orientation": 0
+      },
+      {
+        "id": 36984474937,
+        "url": "https://images1.vinted.net/tc/06_016d5_LSV8iTcwwFqpG7tBhGz3eXaQ/1777206828.webp?s=dccfd0443c36774b8f79512a15b3091ce153c8a7",
+        "orientation": 0
+      },
+      {
+        "id": 36984474945,
+        "url": "https://images1.vinted.net/tc/05_025fd_CuLb1dfwnEWUEEppjXuiEJ8P/1777206828.webp?s=98602b3eb778bbcf8520fe585928fde755b73ee6",
+        "orientation": 0
+      },
+      {
+        "id": 36984474953,
+        "url": "https://images1.vinted.net/tc/05_00f43_vq5iVywoVfnZUVvey2CYwrAT/1777206828.webp?s=0946b2740cbf61e4541a0b01d0a32ca351af4a0e",
+        "orientation": 0
+      },
+      {
+        "id": 36984474962,
+        "url": "https://images1.vinted.net/tc/01_01cab_UT9arUwq4nCkeZJLTsdEcz2W/1777206828.webp?s=e86d314b3af686891502b4ab3458aa709ebeb54c",
+        "orientation": 0
+      },
+      {
+        "id": 36984474974,
+        "url": "https://images1.vinted.net/tc/01_0141f_4s4xNMWQ2oVNg1eGCJwKoWf2/1777206828.webp?s=fffe71a8f9fde7ee236bb2b8480f7bbdda0920b4",
+        "orientation": 0
+      },
+      {
+        "id": 36984474985,
+        "url": "https://images1.vinted.net/tc/01_01753_2pErHgbRvhnLD27CPTZmGdeh/1777206828.webp?s=dddaec0dd4524e64d02a56856934baf55f55df38",
+        "orientation": 0
+      }
+    ],
+    "auth": {
+      "accessToken": "eyJraWQiOiJFNTdZZHJ1SHBsQWp1MmNObzFEb3JIM2oyN0J1NS1zX09QNVB3UGlobjVNIiwiYWxnIjoiUFMyNTYifQ.eyJhY2NvdW50X2lkIjo1NjI2OTkyOCwiYXBwX2lkIjo0LCJhdWQiOiJmci5jb3JlLmFwaSIsImNsaWVudF9pZCI6IndlYiIsImV4cCI6MTc3NzIxMzEwOSwiaWF0IjoxNzc3MjA1OTA5LCJpc3MiOiJ2aW50ZWQtaWFtLXNlcnZpY2UiLCJwdXJwb3NlIjoiYWNjZXNzIiwic2NvcGUiOiJ1c2VyIiwic2lkIjoiN2M3NDhlMzctMTc3NzA1ODEzNCIsInN1YiI6Ijc4Mzg2NjY5IiwiY2MiOiJGUiIsImFuaWQiOiI1OGE1ODcxYy1hMDhmLTQzOTUtYmJkMC1mMTlhZDYyNjc1NGIiLCJhY3QiOnsic3ViIjoiNzgzODY2NjkifX0.wYcx3clzLsd1a3cxH5-1QT-QEz0M2usIJ14lqjDBVeyEt5ZT89dgz8v0U9bfJMRZWzDCz3D-KHgkDIsrS8E3ywROo70lbkE1nSujzYtoHEsRGbx12UVgkHqx-CFivObR6ohJBaXb124k8Iz5zx49qlZNcx1E0ewX7suPx_PlYtnMXazduoM9WV6o4PI0rJ-qubv2t12qSMsx_vuLPdoDf7TsqPoad-h5pvNLlWU3jpjlVMMPjYiIzqnsTq263Sx3Y1ltsm2rRCbD9voWm6yaDUUnBp9oN3F6monrgAn7B0dEeKhk5miI-6TGxKupUOWO_NLkGbJh1c94R4jnGRjugA",
+      "csrfToken": "75f6c9fa-dc8e-4e52-a000-e09dd4084b3e"
+    }
+  }
+}

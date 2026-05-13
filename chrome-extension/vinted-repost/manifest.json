@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Vinted Repost Bridge",
+  "version": "0.1.0",
+  "description": "Relance un repost Vinted depuis le dashboard local dans le vrai navigateur Chrome.",
+  "permissions": ["storage", "tabs", "cookies"],
+  "host_permissions": [
+    "https://www.vinted.fr/*",
+    "http://localhost/*",
+    "https://localhost/*",
+    "http://127.0.0.1/*",
+    "https://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost/*",
+        "https://localhost/*",
+        "http://127.0.0.1/*",
+        "https://127.0.0.1/*"
+      ],
+      "js": ["dashboard-bridge.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://www.vinted.fr/*"],
+      "js": ["vinted-automation.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.vinted.fr/*"],
+      "js": ["vinted-session-bridge.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Vinted Repost Bridge"
+  }
+}

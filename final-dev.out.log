@@ -1,0 +1,13 @@
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3015
+   - Network:      http://192.168.1.25:3015
+   - Experiments (use with caution):
+     · serverActions
+
+ ✓ Starting...
+ ✓ Ready in 1881ms
+ ○ Compiling /api/vinted/diagnostic ...
+ ✓ Compiled /api/vinted/diagnostic in 867ms (302 modules)
+ GET /api/vinted/diagnostic 200 in 1152ms
+ ✓ Compiled /api/sync/vinted in 195ms (304 modules)
+ POST /api/sync/vinted 400 in 426ms

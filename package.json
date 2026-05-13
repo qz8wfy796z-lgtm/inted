@@ -1,0 +1,25 @@
+{
+  "name": "vinted-resale-ops",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "apexcharts": "^5.11.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.2",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.59.1",
+    "react": "^19.0.0",
+    "react-apexcharts": "^2.1.0",
+    "react-dom": "^19.0.0",
+    "react-leaflet": "^5.0.0",
+    "recharts": "^2.15.3",
+    "vinted-client": "^0.0.71"
+  }
+}
